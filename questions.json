@@ -1,0 +1,12 @@
+[
+ {"question": "How much water does the tank hold?", "answer": "1.25"},
+ {"question": "What is the power rating of the heating element?", "answer": "900 watts"},
+ {"question": "How far from the wall should the machine be placed?", "answer": "10 centimetres"},
+ {"question": "How many grams of coffee does one scoop hold?", "answer": "7 grams"},
+ {"question": "How long does a full carafe take to brew?", "answer": "8 minutes"},
+ {"question": "After how long does the machine switch itself off?", "answer": "40 minutes"},
+ {"question": "Can the carafe go in the dishwasher?", "answer": "top rack"},
+ {"question": "How often should I descale the machine?", "answer": "3 months"},
+ {"question": "What does a blinking red light mean?", "answer": "tank is empty"},
+ {"question": "How long is the warranty?", "answer": "2 years"}
+]

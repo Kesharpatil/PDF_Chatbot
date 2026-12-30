@@ -1,0 +1,4 @@
+pypdf
+fastembed
+numpy
+reportlab
